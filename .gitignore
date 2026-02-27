@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# User secrets / local credentials
+.env
+*.user
+
+# IDE
+.vs/
+*.suo
+*.user
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+.fake
